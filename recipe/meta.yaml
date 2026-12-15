@@ -3,7 +3,7 @@
 
 package:
   name: r-snowflakeauth
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 52956e40fde4c690b5e37cd8b63ce3b41e9c66c6f0cd3050eb70b60ee4f7ac93
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
